@@ -99,6 +99,7 @@ class GestorAulas:
             })
         return estado_aulario
 
+    # ejecuta consultas que modifican datos (INSERT, UPDATE, DELETE), sirve para asignar y liberar aulas
     def _execute_commit_query(self, query: str, params: tuple = None) -> bool:
         connection = create_db_connection()
         if not connection:
